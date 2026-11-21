@@ -1,0 +1,10 @@
+# Ambiente virtual e caches do Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Configurações locais da IDE (opcional, mas comum em projetos Python)
+.idea/
