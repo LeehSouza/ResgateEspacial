@@ -1,33 +1,34 @@
-import pygame
-
-# Dimensões da janela
-WIN_WIDTH = 800
+WIN_WIDTH = 960
 WIN_HEIGHT = 600
 FPS = 60
 
-# Paleta de cores (tema galáxia roxa + destaques)
-COLOR_PURPLE_BG = (18, 8, 36)
-COLOR_PURPLE_LIGHT = (140, 90, 220)
+# Cores usadas pelo Menu (e reutilizáveis no projeto)
+COLOR_PURPLE_BG = (60, 30, 90)
 COLOR_WHITE = (255, 255, 255)
-COLOR_YELLOW = (255, 223, 0)
-COLOR_CYAN = (0, 255, 200)
-COLOR_RED = (255, 80, 80)
-COLOR_METEOR = (190, 60, 60)
+COLOR_BLACK = (20, 20, 25)
+COLOR_GRAY = (180, 185, 195)
+COLOR_BLUE = (45, 110, 190)
+COLOR_GREEN = (35, 145, 105)
+COLOR_RED = (215, 70, 70)
+COLOR_YELLOW = (240, 200, 70)
 
-# Opções do menu
-MENU_OPTION = (
-    "NEW GAME",
-    "EXIT"
-)
+# Cores e elementos do cenário da Sala de Espera Biomédica
+COR_FUNDO = (242, 246, 250)
+COR_PISO = (224, 232, 240)
+COR_PAREDE = (180, 196, 214)
+COR_MEDICA = COLOR_WHITE          # Jaleco branco da médica
+COR_BORDA_JALECO = (30, 90, 160)
+COR_PACIENTE_OK = (120, 175, 215)
+COR_PACIENTE_ALERTA = (230, 85, 85)
+COR_NUVEM = (255, 255, 250)
+COR_TEXTO = (25, 35, 45)
+COR_DESTAQUE = (20, 120, 105)
 
-# Comandos exibidos diretamente na tela do menu
-CONTROLS_INFO = (
-    "CONTROLES: Setas Cima/Baixo (Menu) | ENTER (Confirmar)",
-    "NO JOGO: Setas Esquerda/Direita (Mover Astronauta)",
-    "META: Desvie de 15 meteoros para ganhar estrelinhas!"
-)
+VELOCIDADE_MEDICA = 4.5
+ITENS_DISPONIVEIS = ("agua", "remedio", "termometro")
 
-# Regras da demo
-WIN_STARS = 15
-INITIAL_LIVES = 3
-STUDENT_INFO = "Leticia Nascimento | RA: 5540002"
+NOMES_ITENS = {
+    "agua": "Água",
+    "remedio": "Remédio",
+    "termometro": "Termómetro",
+}
